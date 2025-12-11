@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">TestN2</string>
+    <string name="title_activity_crear_repuesto">CreatePartActivity</string>
+    <string name="title_activity_crear_sucursal">CreateBranchActivity</string>
+    <string name="title_activity_ingresar_producto">EnterProductActivity</string>
+    <string name="title_activity_buscar_stock">SearchStockActivity</string>
+
+    <string name="btn_crear_repuesto">Create part</string>
+    <string name="btn_crear_sucursal">Create branch</string>
+    <string name="btn_ingresar_producto">Add product to branch</string>
+    <string name="btn_buscar_stock">Search parts stock</string>
+
+    <string name="lbl_id">ID</string>
+    <string name="lbl_serie">Series</string>
+    <string name="lbl_descripcion">Description</string>
+    <string name="lbl_stock">Stock</string>
+    <string name="btn_aceptar">Accept</string>
+    <string name="btn_cancelar">Cancel</string>
+
+    <string name="lbl_codigo">Code</string>
+    <string name="lbl_nombre">Name</string>
+    <string name="lbl_direccion">Address</string>
+
+    <string name="btn_ingresar_modificar">Add / Modify</string>
+
+</resources>

@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">PruebaN2</string>
+    <string name="title_activity_crear_repuesto">CrearRepuestoActivity</string>
+    <string name="title_activity_crear_sucursal">CrearSucursalActivity</string>
+    <string name="title_activity_ingresar_producto">IngresarProductoActivity</string>
+    <string name="title_activity_buscar_stock">BuscarStockActivity</string>
+
+    <string name="btn_crear_repuesto">Crear repuesto</string>
+    <string name="btn_crear_sucursal">Crear sucursal</string>
+    <string name="btn_ingresar_producto">Ingresar producto a sucursal</string>
+    <string name="btn_buscar_stock">Buscar stock de repuestos</string>
+
+    <string name="lbl_id">ID</string>
+    <string name="lbl_serie">Serie</string>
+    <string name="lbl_descripcion">Descripción</string>
+    <string name="lbl_stock">Stock</string>
+    <string name="btn_aceptar">Aceptar</string>
+    <string name="btn_cancelar">Cancelar</string>
+
+    <string name="lbl_codigo">Código</string>
+    <string name="lbl_nombre">Nombre</string>
+    <string name="lbl_direccion">Dirección</string>
+
+    <string name="btn_ingresar_modificar">Ingresar / Modificar</string>
+
+
+</resources>
